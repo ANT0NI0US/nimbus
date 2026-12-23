@@ -48,6 +48,25 @@ input {
   transform: translateX(-50%);
 }
 /* end coponents */
+/* start brand logo */
+.brand-logo {
+  font-family: "Lobster", cursive;
+  color: white !important;
+  font-size: 28px;
+  line-height: 1;
+  display: inline-block;
+}
+.brand-logo small {
+  display: block;
+  font-family: "Work Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--green-color);
+  margin-top: 4px;
+}
+/* end brand logo */
 /* start styling navbar */
 .navbar {
   background-color: var(--dark-color);
@@ -150,6 +169,19 @@ input {
 .stuff .content {
   max-width: 500px;
 }
+.stuff .order .photo {
+  display: flex;
+  justify-content: flex-end;
+}
+.stuff .order .photo img {
+  max-width: 720px;
+  width: 100%;
+}
+@media (max-width: 767px) {
+  .stuff .order .photo {
+    justify-content: center;
+  }
+}
 /* end styling stuff */
 /* start styling team */
 .team {
@@ -190,9 +222,6 @@ input {
 /* start styling footer */
 .footer {
   background-color: var(--dark-color);
-}
-.footer .informations .bondi {
-  color: var(--yellow-color);
 }
 .footer .links li svg {
   width: 20px;
