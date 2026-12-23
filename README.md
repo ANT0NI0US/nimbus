@@ -2,7 +2,7 @@
 
 A Bootstrap-based multi-section landing page for a creative design studio: About, Services, Portfolio, and Contact Us, with a responsive navbar (collapsible on mobile) and a fully responsive grid layout.
 
-**Live:** https://nimbus-bootstrap-website.netlify.app/
+**Live:** https://nimbus-five-wheat.vercel.app/
 
 ## Stack
 - HTML5, CSS3, Bootstrap 5
